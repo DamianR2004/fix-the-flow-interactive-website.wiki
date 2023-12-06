@@ -20,6 +20,14 @@ Ik heb ervoor gekozen om een aparte pagina aan te maken voor het contactformulie
 4. Dan komt de gebruiker in het laadscherm terecht waar het formulier naar Funda wordt gestuurd.
 5. Als dat is gelukt dan krijgt de gebruiker een bevestiging dat het formulier goed is verzonden en aangekomen, en dat ze binnen een bepaalde tijdsperiode een bericht terug krijgen.
 
+
+### Wireflow na feedback
+
+Ook heb ik op mijn wireflow en het gebruik van JS feedback gekregen van zowel de gastdocent als eigen docent. Hierin kwam tevoren dat ik sommige onderdelen in mijn contactpagina al in de 'main' pagina kan verwerken in plaats een aparte pagina te maken. Ook is het misschien nog mogelijk een kleine interactie in de input te verwerken, zoals een kleurverandering of een kleine animatie.
+
+Na deze feedback heb ik een nieuwe wireflow en breakdown schets gemaakt die ik hieronder heb ingevoegd: 
+
+
 # Ontwerpen
 # Bouwen
 # Integreren 
