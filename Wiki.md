@@ -34,3 +34,14 @@ Na deze feedback heb ik een nieuwe wireflow en breakdown schets gemaakt die ik h
 # Bouwen
 # Integreren 
 # Testen
+
+### Week 1 feedback
+
+In de eerste week van de Interactive element opdracht hebben we feedback / issues van 2e-jaars gekregen. Ik had alleen nog maar de HTML af geschreven omdat ik weinig tijd had. Ik heb hier 5 issues gekregen die ik hieronder heb genoteerd:
+
+* Gebruik H1 een keer
+* Vergeet koppeling van label niet
+* Classnamen staan nu in het Nederlands
+* Input i.p.v. button
+* B omzetten in CSS
+
