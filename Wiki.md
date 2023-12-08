@@ -6,6 +6,9 @@ Voor deze leertaak heb ik ervoor gekozen om mijn eigen user-story te schrijven, 
 
 Wilhelmina en Paul (beide 70-plus) hebben een vraag over de website van Funda. Momenteel kunnen ze moeilijk een berichtje sturen naar Funda omdat er op de favorieten pagina alleen een e-mailadres te vinden is. De oplossing kan een contactformulier met interactieve elementen zijn, zo kunnen ze makkelijk een berichtje sturen en weten ze ook dat deze goed verstuurd is. 
 
+
+# Ontwerpen
+
 ### De wireflow
 
 Ik heb ervoor gekozen om een aparte pagina aan te maken voor het contactformulier. Hierbij heb ik ook een wireflow getekend, hieronder laat ik zien welke stappen er nodig zijn om het contactformulier te kunnen versturen:
@@ -28,7 +31,6 @@ Ook heb ik op mijn wireflow en het gebruik van JS feedback gekregen van zowel de
 Na deze feedback heb ik een nieuwe wireflow en breakdown schets gemaakt die ik hieronder heb ingevoegd: 
 
 
-# Ontwerpen
 # Bouwen
 # Integreren 
 # Testen
