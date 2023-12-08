@@ -31,6 +31,17 @@ Ook heb ik op mijn wireflow en het gebruik van JS feedback gekregen van zowel de
 Na deze feedback heb ik een nieuwe wireflow en breakdown schets gemaakt die ik hieronder heb ingevoegd: 
 
 
+![IMG_4255](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/b3c02012-60b3-4ab7-8433-1a616d9e206d)
+![IMG_4256](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/d7fa2fc1-91bb-4d4b-b173-116a351205f3)
+
+
+### Breakdown schets
+
+Ook heb ik nog een breakdownschets gemaakt van de contactpagina met HTML elementen. Hieronder heb ik er een foto van ingevoegd: 
+
+![IMG_4257](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/6ae5238a-e915-4338-862b-e4f48a6fd733)
+
+
 # Bouwen
 # Integreren 
 # Testen
