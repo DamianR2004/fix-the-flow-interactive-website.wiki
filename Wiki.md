@@ -43,7 +43,33 @@ Ook heb ik nog een breakdownschets gemaakt van de contactpagina met HTML element
 
 
 # Bouwen
+
+Voor het bouwproces heb ik op het gebied van Javascript een stukje code geschreven zodat ik een dialog kan openen. Daarnaast heb ik ook nog dingen in mijn HTML aangepast zodat mijn ontwerp uit de wireflow nog beter tot leven komt. Hieronder heb ik de voorbeelden met wat uitleg neergezet:
+
+### Dialog in JavaScript:
+
+Ik heb dit idee al eens eerder gebruikt in mijn website voor het openen van een andere dialog. Nadat ik alles in HTML had neergezet liep ik tegen een probleem aan dat ik hem nog niet kon openen, ook niet nadat ik de code van de andere dialog had vergeleken. Toen ik hierna op internet verder ging zoeken kwam ik er achter dat er meerdere manieren waren om een dialog te openen. De code die ik nu gebruik is zonder het toevoegen van een classList. Omdat ik een 'click' eventlistener koppel aan de button en een showModal gebruik kan ik toch het dialog openen. Hieronder heb ik een snippet van mijn code neergezet:
+
+[Dialog open JS](https://github.com/DamianR2004/fix-the-flow-interactive-website/blob/84fe7c22809f12cc151a89d0796b805b81dc5928/scripts/script.js#L28-L34)
+
+### meta refresh
+
+Ook liep ik aan het begin nog tegen een probleem aan dat site niet automatisch naar een andere pagina laadt als er niks gebeurd. Ik heb al meerdere malen buttons gebruikt om naar een andere pagina te switchen. Door een aanpassing in het meta tag (binnen de 'versturen' pagina) is het mogelijk om dit wel te kunnen doen. Hier heb ik de code neergezet: ``` <meta http-equiv="refresh" content="5;url=https://damianr2004.github.io/fix-the-flow-interactive-website/verzonden.html?" />``` 
+
+Het stukje content=5 staat voor het aantal seconden dat er over gedaan moet worden voordat de volgende 'content', wat hier de url naar mijn verzonden pagina is wordt ingeladen.
+
+
+
+
+
+
+
 # Integreren 
+
+Hier staat de live-link van mijn website:
+
+
+
 # Testen
 
 ### Week 1 feedback
@@ -55,4 +81,41 @@ In de eerste week van de Interactive element opdracht hebben we feedback / issue
 * Classnamen staan nu in het Nederlands
 * Input i.p.v. button
 * B omzetten in CSS
+
+
+### Week 1 Feedback omzetten
+
+Van de 2e-jaars heb ik vorige week feedback gekregen, deze punten heb ik nu bijna allemaal opgelost. Hieronder beschrijf ik hoe ik dat heb gedaan:
+
+
+* Gebruik H1 een keer
+
+Ik heb nu geen gebruik meer gemaakt van de h1 in het dialog bestand, dit bleek niet nodig te zijn en daarom heb ik de H1 weggewerkt.
+
+* Vergeet koppeling van label niet
+
+In de code zag ik later ook dat ik een label element was vergeten af te sluiten, na het herlezen van de code heb ik nog een label toegevoegd en is het opgelost.
+
+* Classnamen staan nu in het Nederlands
+
+Dit puntje heb ik nog niet kunnen oplossen. Dat komt omdat dit over de footer gaat, ik ben van plan dit in de laatste week van de sprint te verwerken.
+
+* Input i.p.v. button
+
+Ook kreeg ik de tip om inputs te gebruiken in plaats van buttons. Dit heb ik ook aangepast door de buttons uit mijn dialog te verwijderen en inputs met submit te gebruiken. Hieronder heb ik een stukje code neergezet:
+
+```    <form action="versturen.html">
+       <input type="submit" value="versturen" name="versturen"/>
+       </form>
+
+       <form>
+       <input type="submit" value="Annuleren" name="annuleren" formnovalidate/>
+       </form>
+                    
+```
+
+* B omzetten in CSS
+
+Ook werd er nog aangeraden om B elementen niet te gebruiken en de styling voor de fonts binnen css te doen. Dit heb ik ook opgelost omdat ik had besloten dat een H1 niet meer nodig was.
+
 
