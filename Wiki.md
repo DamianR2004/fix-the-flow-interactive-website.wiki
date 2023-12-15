@@ -140,5 +140,8 @@ Alle stappen die moeten worden gevolgd zijn ook allemaal voldaan. Dus de proefte
 
 ### User test
 
-Ik heb een 2e jaars mijn site laten uittesten. Eerst heb ik het scenario laten zien en hem daarna de test laten doen, en daarbij niks gezegd wat hij moest doen. Uit de test bleek dat het erg duidelijk was wat er gedaan moest worden en hoe het allemaal werkte. Ook zag alles er heel netjes uit. 
+Ik heb hiervoor een 2e jaars mijn site laten uittesten. Eerst heb ik het scenario laten zien en hem daarna de test laten doen, en daarbij niks gezegd wat hij moest doen. Uit de test bleek dat het erg duidelijk was wat er gedaan moest worden en hoe het allemaal werkte. Ook zag alles er heel netjes uit. Daarnaast was de switch tussen pagina's (versturen naar verzenden) ook heel leuk. 
+
+Het enige ding wat nog niet helemaal werkte was dat je niet alles hoeft in te vullen om het formulier te kunnen versturen. Ik had al gebruik gemaakt van ```required``` in mijn code. Maar omdat ```  <form action="versturen.html"> ``` er ook instaat conflicten ze met elkaar. Ik probeer dit nog op te lossen.
+
 
