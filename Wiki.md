@@ -124,10 +124,17 @@ Ook werd er nog aangeraden om B elementen niet te gebruiken en de styling voor d
 
 ## Testplan
 
-Taak: 
+### Taak: 
 
 Neem contact op met Funda
 
-Scenario:
+### Scenario:
 
 Paul (93) heeft een vraag over de website van Funda. Dit komt omdat hij niet begrijpt hoe hij een account moet aanmaken. Paul heeft belangst dus bellen is geen optie, dus hij wilt makkelijk contact opnemen met Funda zonder te hoeven bellen. 
+
+
+### Proeftest
+
+Ik heb mijn proeftest door Lisa laten uitvoeren, eerst heb ik het scenario uitgelegd en daarna heeft ze een test op mijn site gedaan. 
+Alle stappen die moeten worden gevolgd zijn ook allemaal voldaan. Dus de proeftest is goed gegaan. 
+
