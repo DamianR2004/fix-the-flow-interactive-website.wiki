@@ -138,3 +138,7 @@ Paul (93) heeft een vraag over de website van Funda. Dit komt omdat hij niet beg
 Ik heb mijn proeftest door Lisa laten uitvoeren, eerst heb ik het scenario uitgelegd en daarna heeft ze een test op mijn site gedaan. 
 Alle stappen die moeten worden gevolgd zijn ook allemaal voldaan. Dus de proeftest is goed gegaan. 
 
+### User test
+
+Ik heb een 2e jaars mijn site laten uittesten. Eerst heb ik het scenario laten zien en hem daarna de test laten doen, en daarbij niks gezegd wat hij moest doen. Uit de test bleek dat het erg duidelijk was wat er gedaan moest worden en hoe het allemaal werkte. Ook zag alles er heel netjes uit. 
+
