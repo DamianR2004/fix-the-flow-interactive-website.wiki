@@ -121,3 +121,13 @@ Ook kreeg ik de tip om inputs te gebruiken in plaats van buttons. Dit heb ik ook
 Ook werd er nog aangeraden om B elementen niet te gebruiken en de styling voor de fonts binnen css te doen. Dit heb ik ook opgelost omdat ik had besloten dat een H1 niet meer nodig was.
 
 
+
+## Testplan
+
+Taak: 
+
+Neem contact op met Funda
+
+Scenario:
+
+Paul (93) heeft een vraag over de website van Funda. Dit komt omdat hij niet begrijpt hoe hij een account moet aanmaken. Paul heeft belangst dus bellen is geen optie, dus hij wilt makkelijk contact opnemen met Funda zonder te hoeven bellen. 
