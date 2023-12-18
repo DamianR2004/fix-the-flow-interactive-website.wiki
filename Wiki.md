@@ -144,4 +144,13 @@ Ik heb hiervoor een 2e jaars mijn site laten uittesten. Eerst heb ik het scenari
 
 Het enige ding wat nog niet helemaal werkte was dat je niet alles hoeft in te vullen om het formulier te kunnen versturen. Ik had al gebruik gemaakt van ```required``` in mijn code. Maar omdat ```  <form action="versturen.html"> ``` er ook instaat conflicten ze met elkaar. Ik probeer dit nog op te lossen.
 
+## Feedback en Feedforward
+
+Voor deze opdracht moesten we voor onze interactieve website kijken waar er gebruik gemaakt wordt van feedback, feedforward en progressive disclosure. In de foto's hieronder heb ik per event gezegd of het feedback/forward is en wat de gebruiker ziet of moet doen. 
+![Untitled-8](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/9691a7f7-f707-4006-835a-a02aacd9b3d3)
+![Untitled-7](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/2b70a5a0-a3a4-4098-900d-62f14cc9227e)
+![Untitled-6](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/5211af7a-39e4-4a67-acf5-8dd59553a146)
+![Untitled-5](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/73970a89-b61c-473b-8187-fa00e0555055)
+
+
 
