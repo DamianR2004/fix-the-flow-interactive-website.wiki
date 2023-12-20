@@ -153,4 +153,19 @@ Voor deze opdracht moesten we voor onze interactieve website kijken waar er gebr
 ![Untitled-5](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/73970a89-b61c-473b-8187-fa00e0555055)
 
 
-.
+
+
+## Zero state 
+
+### Wat is er?
+
+leden lijst met een toevoerknop, met huizen advertenties
+
+Waar ben je? 
+
+Ledenlijst maar kan nog duidelijker worden uitgelegd 
+
+Waar kan je naartoe?
+
+Leden toevoegen, huizen en contact opnemen.
+
