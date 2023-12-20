@@ -169,3 +169,14 @@ Waar kan je naartoe?
 
 Leden toevoegen, huizen en contact opnemen.
 
+
+Feedback 2ejaars:
+
+Ook heb ik de site in zero state aan een 2e-jaars laten zien en heb ik ook nog wat tips gekregen. Wat ik nog in mijn site ga toevoegen zijn 'breadcrumbles zodat de gebruiker weet hoe hij weer terug naar de hoofdpagina of lijsten pagina toe kan. Ook kan ik nog een kleine tekst bij de filter balk neerzetten. 
+
+Hieronder heb ik nog een image ingevoegd:
+![IMG_4328](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/36117116-fb88-413a-94b8-9ba8848d8779)
+
+
+
+
