@@ -156,6 +156,10 @@ Voor deze opdracht moesten we voor onze interactieve website kijken waar er gebr
 
 
 ## Zero state 
+<img width="1512" alt="Scherm­afbeelding 2023-12-22 om 08 32 59" src="https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/fe168aee-7e3f-4427-8f46-25208584a48f">
+
+
+
 
 ### Wat is er?
 
@@ -170,7 +174,7 @@ Waar kan je naartoe?
 Leden toevoegen, huizen en contact opnemen.
 
 
-Feedback 2ejaars:
+### Feedback 2ejaars:
 
 Ook heb ik de site in zero state aan een 2e-jaars laten zien en heb ik ook nog wat tips gekregen. Wat ik nog in mijn site ga toevoegen zijn 'breadcrumbles zodat de gebruiker weet hoe hij weer terug naar de hoofdpagina of lijsten pagina toe kan. Ook kan ik nog een kleine tekst bij de filter balk neerzetten. 
 
@@ -178,5 +182,18 @@ Hieronder heb ik nog een image ingevoegd:
 ![IMG_4328](https://github.com/DamianR2004/fix-the-flow-interactive-website/assets/144007686/36117116-fb88-413a-94b8-9ba8848d8779)
 
 
+### Feedback funda sprint 5
 
+Ook voor deze keer heb ik nog wat feedback van Funda gekregen. En deze keer op 3 punten namelijk:
 
+1. Maak de breadcrumbs iets duidelijker
+
+Voor deze keer had ik de feedback van de vorige keer verbeterd door gebruik te maken van breadcrumbs. Dit komt omdat er de vorige keer was gezegd dat het niet heel makkelijk is om terug te gaan naar bijvoorbeeld een home of lijsten pagina. Door middel van de Breadcrumbs is dit wel mogelijk. Deze keer werd er gezegd dat het nog niet heel duidelijk is dat het breadcrumbs zijn. 
+
+Ik ga dit aanpassen door een animatie toe te voegen als er over de breadcrumbs wordt gehoverd. 
+
+2. Zorg voor makelaarslogos
+
+Iets wat ik er ook nog in moet zetten is het gebruik van makelaarslogos. Ook werd er aangegeven dat makelaars het heel erg belangrijk vinden als er gebruik wordt gemaakt van hun logos, dit komt omdat ze dan op het gebied van marketing nog duidelijker zichtbaar willen zijn
+
+Dit kan ik makkelijk aanpassen door de logos daadwerkelijk in de website te zetten.
